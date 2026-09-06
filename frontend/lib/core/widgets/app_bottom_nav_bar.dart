@@ -50,7 +50,7 @@ class AppBottomNavBar extends StatelessWidget {
               routeName = '/vai';
               break;
             case 4:
-              routeName = '/more';
+              routeName = '/settings';
               break;
             default:
               routeName = '/';
@@ -59,14 +59,14 @@ class AppBottomNavBar extends StatelessWidget {
         },
         items: const [
           BottomNavigationBarItem(
-            icon: Icon(Icons.storefront_outlined),
-            activeIcon: Icon(Icons.storefront_rounded),
-            label: 'Inventory',
+            icon: Icon(Icons.dashboard_outlined),
+            activeIcon: Icon(Icons.dashboard_rounded),
+            label: 'Dashboard',
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.assignment_outlined),
-            activeIcon: Icon(Icons.assignment_rounded),
-            label: 'Counting',
+            icon: Icon(Icons.inventory_2_outlined),
+            activeIcon: Icon(Icons.inventory_2_rounded),
+            label: 'Inventory',
           ),
           BottomNavigationBarItem(
             icon: Icon(Icons.notifications_none_rounded),
@@ -79,8 +79,9 @@ class AppBottomNavBar extends StatelessWidget {
             label: 'V.ai',
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.more_horiz_rounded),
-            label: 'More',
+            icon: Icon(Icons.settings_outlined),
+            activeIcon: Icon(Icons.settings_rounded),
+            label: 'Settings',
           ),
         ],
       ),
